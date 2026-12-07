@@ -1,0 +1,4 @@
+tools/data/
+tools/.venv/
+.DS_Store
+__pycache__/
